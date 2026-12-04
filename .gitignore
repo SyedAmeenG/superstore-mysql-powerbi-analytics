@@ -1,0 +1,22 @@
+# Power BI temporary, cache, and lock files
+*.pbix.lock
+*.pbit.lock
+~$*.pbix
+~$*.pbit
+*.pbiviz
+SecurityBindings
+
+# MySQL local logs, credentials, and temporary dumps
+*.err
+*.pid
+*.sock
+*.log
+my.cnf
+.env
+
+# OS & Editor clutter
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
